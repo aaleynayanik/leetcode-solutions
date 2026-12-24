@@ -1,1 +1,1 @@
-# Easy Level C Solutions
+# Easy Level C and Python Solutions
