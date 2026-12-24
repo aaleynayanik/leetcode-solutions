@@ -1,4 +1,4 @@
-# leetcode-c-solutions-
+# leetcode-solutions
 My C and Python solutions for LeetCode problems
 
 | # | Problem | Difficulty | Solution |
